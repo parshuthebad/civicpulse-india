@@ -1,6 +1,5 @@
 # CivicPulse — National Deepfake & Fact-Verification Portal (Government of India Initiative)
 
-
 **Track 1: Civic Pulse, Digital Governance & Public Information**
 
 An inspired, official Government of India web portal for real-time Fact-Verification, Deepfake Image/Video Forensics, Audio Voice-Clone Auditing, Real-Time Camera Person & Object Detection, Harmful/Deepfake Content Safety Alerts, and Integrated Cyber Complaint Filing.
